@@ -1,7 +1,7 @@
 %Initial conditions of the model
 
 %% Initial nodes with fish
-% seed = 68; % somewhere in the middle of the network    
+% seed = 8; % somewhere in the middle of the network    
 % seed = [outlet]; %outlet node
 seed = 1:n_nodes; %to seed all the nodes
 
