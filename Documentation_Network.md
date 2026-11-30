@@ -7,7 +7,7 @@
 This document describes the variables present in the network data file. Units of specific quantities are reported in squared brackets. 
 
 For the sake of clarity, variable size is reported for a network with N internal nodes and a "ghost" outlet (node 0).
-K-size of "X\_full" and "Y\_full" depends on spatial discretization of the real trace of river reaches.
+K-size of "X\_full" and "Y\_full" depends on the spatial discretization of the real trace of river reaches.
 
 
 
