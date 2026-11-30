@@ -49,7 +49,7 @@ end
         b2 = 0.1;  %adults
     if exist('Bias_with_HSI','var') && Bias_with_HSI %load values only when required
         % Extreme values for the logistic function
-            bM1 = 2 * abs(b1); %max juvenils
+            bM1 = 2 * abs(b1); %max juveniles
             bm1 = abs(b1)/2;   %min juveniles
             bM2 = 2 * abs(b2); %max adults
             bm2 = abs(b2)/2;   %min adults
@@ -64,9 +64,9 @@ end
 
 % Dispersal rate parameters per age class
     % Default values
-        l0_0 = 0;     %fry? alevins?
-        l1_0 = 0.015; %juveniles %0.015
-        l2_0 = 0.06;  %adults %0.06
+        l0_0 = 0;     %young-of-the-year
+        l1_0 = 0.015; %juveniles
+        l2_0 = 0.06;  %adults
     if exist('Dispersal_with_HSI','var') && Dispersal_with_HSI %load values only when required
         % Parameters for the logistic function
             kLmax = 2; %l_max-to-l_0 ratio
