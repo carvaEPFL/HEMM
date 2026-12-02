@@ -4,10 +4,10 @@
 
 ## Overview
 
-This document describes the variables present in the network data file. Units of specific quantities are reported in squared brackets. 
+This document describes the variables present in the network data file. Units of specific quantities are reported in square brackets. 
 
 For the sake of clarity, variable size is reported for a network with N internal nodes and a "ghost" outlet (node 0).
-K-size of "X\_full" and "Y\_full" depends on the spatial discretization of the real trace of river reaches.
+K-size of "X\_full" and "Y\_full" depends on the spatial discretization of the real river-reach traces.
 
 
 
@@ -23,8 +23,8 @@ K-size of "X\_full" and "Y\_full" depends on the spatial discretization of the r
 |D\_spawn|N × N / numeric matrix|Pairwise distance matrix accounting for barriers during spawning period \[m]|
 |Length|N × 1 / numeric vector|Length of river reaches \[m]|
 |Width|N × 1 / numeric vector|Width of river reaches \[m]|
-|slope|N × 1 / numeric vector|Bed slope of river reaches \[-]|
-|Manning|N × 1 / numeric vector|Manning number of river reaches \[s m^(-1/3)]|
+|slope|N × 1 / numeric vector|Bed slope of river reaches \[-] (optional)|
+|Manning|N × 1 / numeric vector|Manning number of river reaches \[s m^(-1/3)] (optional)|
 |X|(N+1) × 1 / numeric vector|X-coordinate array of nodes, in a specific CRS \[m]|
 |Y|(N+1) × 1 / numeric vector|Y-coordinate array of nodes, in a specific CRS \[m]|
 |X\_full|K × 1 / numeric vector|X-coordinates of points along river reaches, in a specific CRS \[m]|
