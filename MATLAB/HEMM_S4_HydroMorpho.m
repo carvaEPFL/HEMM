@@ -77,6 +77,14 @@ try
     if ~exist('Manning','var')
         load Data\Manning
     end
+    while sum(isnan(Manning))>0
+        Manning ((isnan(Manning)).*(SO == 1)==1) = 1/20;
+        Manning ((isnan(Manning)).*(SO == 2)==1) = 1/27;
+        Manning ((isnan(Manning)).*(SO == 3)==1) = 1/35;
+        Manning ((isnan(Manning)).*(SO == 4)==1) = 1/42;
+        Manning ((isnan(Manning)).*(SO == 5)==1) = 1/52;
+        Manning ((isnan(Manning)).*(SO == 6)==1) = 1/65;
+    end
 catch
     Manning = zeros (size (up_nodes,1),1);
     Manning (SO == 1) = 1/20;
@@ -90,7 +98,15 @@ end
 % Slope [-]
 try 
     if ~exist('slope','var')
-        load Data\Manning
+        load Data\slope
+    end
+    while sum(isnan(slope))>0
+        slope ((isnan(slope)).*(SO == 1)==1) = 0.012;
+        slope ((isnan(slope)).*(SO == 2)==1) = 0.0103;
+        slope ((isnan(slope)).*(SO == 3)==1) = 0.0085;
+        slope ((isnan(slope)).*(SO == 4)==1) = 0.0068;
+        slope ((isnan(slope)).*(SO == 5)==1) = 0.0050;
+        slope ((isnan(slope)).*(SO == 6)==1) = 0.00325;
     end
 catch
     slope = zeros (size (up_nodes,1),1);
@@ -102,6 +118,7 @@ catch
     slope (SO == 6) = 0.00325;
 end
 
+% Slope Adjustment after Restoration (long-term morphodynamic equilibrium)
 if Restoration == 1 && Slope_Adj == 1
     slope(Restored_ID) = slope(Restored_ID) * (Width0/Width(Restored_ID))^(14/33);    
 end
